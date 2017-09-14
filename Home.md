@@ -1,2 +1,2 @@
-Welcome to InsightCAE
-=====================
+Welcome to InsightCAE!
+======================
