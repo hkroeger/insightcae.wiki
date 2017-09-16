@@ -9,6 +9,7 @@ In brackets, the tested version and the ubuntu package name is given.
 
 General dependencies :
 
+* [CMake](https://cmake.org/) (3.5, cmake, cmake-curses-gui)
 * [Armadillo](http://arma.sourceforge.net/) (6.5, libarmadillo6, libarmadillo-dev)
 * [GNU Scientific Library](https://www.gnu.org/software/gsl/) (2.1, libgsl-dev, gsl-bin)
 * [Boost](http://www.boost.org/) (1.58.0, libboost-all-dev)
@@ -47,6 +48,44 @@ For the web workbench (yet experimental)
 
 * [Wt toolkit](https://www.webtoolkit.eu/wt) (3.8, libwt38, libwthttp38)
 
+If your distribution or system does not provide packages for the required version, you can build it on your own. 
+There are some build scripts which can serve as a starting point. Note that it might become necessary to change the settings on your system.
+You can build the dependency packages by going through the following steps:
+
+First of all, add a "source" statement to your bashrc for settings a proper bin and lib path.
+This is already required during build, so insert the follwing statement into your "~/.bashrc"
+and activate the changes by continuing in a new terminal:
+
+    source $HOME/<path/to/installation>/insight/thirdparty/bashrc
+
+Change into the build directory
+
+    $ cd insight/thirdparty_src
+
+Download and unpack the source tarballs of the packages you need.
+You can get the right version from the respective website.
+Some source archives have also been copied to this location:
+
+    http://sourceforge.net/projects/insightcae/files/dependencies/TARBALLS
+
+Then build the required packages. For each package, there is a script named "build_XXX.sh".
+In the simplest case, it is sufficient to execute it. In case the build configuration needs to
+be changed, the script can serve as a starting point.
+
+The order of building the packages might be important, depending on what you need to build and
+what is already on the system. The following order should work:
+
+    $ ./build_boost.sh
+    $ ./build_cmake.sh
+    $ ./build_armadillo.sh
+    $ ./build_gsl.sh
+    $ ./build_python.sh
+    $ ./build_qt.sh
+    $ ./build_qwt.sh
+    $ ./build_gnuplot.sh
+    $ ./build_dxflib.sh
+    $ ./build_oce.sh
+
 ### Installation using Binary Packages
 
 Binary packages for the latest LTS version of Ubuntu linux are provided.
@@ -63,7 +102,7 @@ Then install the software by executing:
 
 ### Building from Sources
 
-The sources are hosted in a git repository at Github.
+The sources of InsightCAE are hosted in a git repository at Github.
 Clone the sources from the git repository by executing:
 
     $ git clone https://github.com/hkroeger/insightcae.git insight-src
