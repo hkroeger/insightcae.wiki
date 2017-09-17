@@ -87,7 +87,7 @@ Supported operations are listed in the following table.
 
   **InsightCAD script**                            | **Description**
   -------------------------------------------------|:----------------------------
-  + - \* /                                         | basic algebra
+  \+ - * /                                          | basic algebra
   mag(&lt;vector&gt;)                              | magnitude of vector
   sqrt(&lt;scalar&gt;)                             | square root
   sin(&lt;scalar&gt;)                              | sin(x)
@@ -133,7 +133,7 @@ Supported operations are listed in the table below.
 
   **InsightCAD script**                        | **Description**
   ---------------------------------------------|:----------------------------------------
-  + -                                          | basic algebra
+  \+ -                                         | basic algebra
   [&lt;x&gt;, &lt;y&gt;, &lt;z&gt;]            | vector from components
   &lt;feature&gt;@&lt;vector&gt;               | vector property of feature
   &lt;scalar&gt;\*&lt;vector&gt;               | scaled vector
@@ -142,10 +142,8 @@ Supported operations are listed in the table below.
   bbmin(&lt;feature&gt;)                       | minimum corner of feature bounding box
   bbmax(&lt;feature&gt;)                       | maximum corner of feature bounding box
   cog(&lt;feature&gt;)                         | center of gravity coordinates of feature
-  refpt(&lt;datum&gt;)                         | reference point of datum
-                                               | (base point of axis or plane)
-  refdir(&lt;datum&gt;)                        | reference direction of datum
-                                               | (direction of axis or normal of plane)
+  refpt(&lt;datum&gt;)                         | reference point of datum (base point of axis or plane)
+  refdir(&lt;datum&gt;)                        | reference direction of datum (direction of axis or normal of plane)
 
 
 There are vectors predefined in each model. They are listed in the table below.
@@ -182,9 +180,8 @@ Supported operations are listed in the following table.
   SPlane(&lt;vector:p0&gt;, &lt;vector:n&gt;, &lt;vector:e_up&gt;) |  Additionally, the y-direction of the plane CS is aligned with e_up.
   RefAxis(&lt;vector:p0&gt;, &lt;vector:e_x&gt;)  |  Axis with origin p0 and direction e_x.
   xsec_axpl(&lt;datum:ax&gt;, &lt;datum:pl&gt;)   |  Datum point at intersection between axis ax and plane pl
-  xsec_plpl(&lt;datum:pl1&gt;, &lt;datum:pl2&gt;) |  Datum axis at intersection between plane $p_1$ and $p_2$
-  xsec_ppp(&lt;datum:pl1&gt;, &lt;datum:pl2&gt;,  |  Datum point at intersection between three planes
-  &lt;datum:pl3&gt;)                              |
+  xsec_plpl(&lt;datum:pl1&gt;, &lt;datum:pl2&gt;) |  Datum axis at intersection between plane pl1 and pl2
+  xsec_ppp(&lt;datum:pl1&gt;, &lt;datum:pl2&gt;, &lt;datum:pl3&gt;)  |  Datum point at intersection between three planes
 
 
 There are datums predefined in each model. They are listed in the table below:
@@ -196,7 +193,7 @@ There are datums predefined in each model. They are listed in the table below:
   YZ                      | Y-Z-Plane
 
 
-#### Features {#sec:features}
+#### Features
 
 A very simple example is given below. It consists of two primitive
 features (cylinder) and a boolean operation (subtraction).
@@ -397,12 +394,9 @@ Specialized functions:
     isPartOfSolid(&lt;set&gt;)              | B          | true, if edge is part of one of the solids in set
     isCoincident(&lt;set&gt;)               | B          | true, if edge is coincident with one of the edges in set
     isIdentical(&lt;set&gt;)                | B          | true, if edge is identical with one of the edges in set
-    projectionIsCoincident(&lt;set&gt;, &lt;vec:p0&gt;, |&lt;vec:n&gt;, |&lt;vec:up&gt;, &lt;scalar:tol&gt;)
-                                            | B          | true, if projection of edge is coincident
-                                            |            | with some edge in set
+    projectionIsCoincident(&lt;set&gt;, &lt;vec:p0&gt;, &lt;vec:n&gt;, &lt;vec:up&gt;, &lt;scalar:tol&gt;) | B          | true, if projection of edge is coincident with some edge in set
     len                                     | Q          | length of edge
-    radialLen(&lt;vec:ax&gt;, &lt;vec:p0&gt;) | Q        | radial distance between ends
-                                            |            | with respect to axis (p0,ax)
+    radialLen(&lt;vec:ax&gt;, &lt;vec:p0&gt;) | Q        | radial distance between ends with respect to axis (p0,ax)
     CoG                                     | Q          | center of gravity of edge
     start                                   | Q          | start point coordinates
     end                                     | Q          | end point coordinates
@@ -531,8 +525,8 @@ An example is given below:
 
 Result: ISCAD model (left) and resulting mesh (right):
 
-![image](gmsh_example_iscad)
-![image](gmsh_example_mesh)
+![image](gmsh_example_iscad.png)
+![image](gmsh_example_mesh.png)
 
 ### Graphical Editor ISCAD
 
@@ -560,7 +554,7 @@ After parsing the model, the following results are displayed:
 -   All defined datums are listed in the "Datums" list box. Again, the
     check box controls, whether the datum is displayed in the 3D view.
 
-![Screenshot of the ISCAD main window](screenshot_iscad)
+![Screenshot of the ISCAD main window](screenshot_iscad.png)
 
 #### 3D Graphics Display
 
@@ -584,7 +578,7 @@ selected and all its contained reference points are displayed.
 When the right mouse button is pressed, a context menu for the selected
 feature is displayed.
 
-![image](screen_iscad_contextmenu_3d)
+![image](screen_iscad_contextmenu_3d.png)
 
 The context menu provides these functions:
 
@@ -606,7 +600,7 @@ the context menu is available:
 
 -   Context menu on "Sketch" command:
 
-    ![image](screenshot_iscad_context_sketch)
+    ![image](screenshot_iscad_context_sketch.png)
     
     When selecting the "Edit Sketch..." entry, FreeCAD is launched and
     the sketch editor opened. If the FreeCAD-file or sketch inside it is
@@ -614,7 +608,7 @@ the context menu is available:
 
 -   Context menu on "loadmodel" command:
 
-    ![image](screenshot_iscad_context_loadmodel)
+    ![image](screenshot_iscad_context_loadmodel.png)
     
     When selecting the "Edit Model..." entry, another instance of iscad
     is launched with the specified model script loaded.
