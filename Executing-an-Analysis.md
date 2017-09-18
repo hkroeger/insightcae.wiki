@@ -34,36 +34,36 @@ After the analysis run has finished, the computed result elements are loaded and
  The results can now be inspected. Above the element list, there is a button for creating a report from the result elements ("Create Report..."). The report contains the input parameters together with all elements from the result preview in a high resolution PDF file. In the following, two excerpts are shown.
  The report is created through the LaTeX typeset system. By default, a plain LaTeX template is used. A different template can be selected by setting the environment variable INSIGHT_REPORT_TEMPLATE to a customized template report.
  
- ![Report Airfoil P1 and P2](insight_airfoil_report_1.png)
+![Report Airfoil P1 and P2](insight_airfoil_report_1.png)
  
-  ![Report Airfoil P6 and P7](insight_airfoil_report_2.png)
+![Report Airfoil P6 and P7](insight_airfoil_report_2.png)
   
 
 ### Executing Analyses from the Command Line
 
 The parameter file, which can be saved from within the workbench is a plain text, XML-formatted file. It can be edited with any text editor. Instead of running the analysis from within the workbench, it is also possible to execute it through a command line tool from the command line or from a shell script. The command for this is "analyze" which understands a number of command line options:
 
->user@localhost:~$ analyze --help
->Allowed options:
->  --help                  produce help message
->  -x [ --skiplatex ]      skip execution of pdflatex
->  -w [ --workdir ] arg    execution directory
->  -c [ --savecfg ] arg    save final configuration (including command line 
->                          overrides) to this file
->  -b [ --bool ] arg       boolean variable assignment
->  -l [ --selection ] arg  selection variable assignment
->  -s [ --string ] arg     string variable assignment
->  -p [ --path ] arg       path variable assignment
->  -d [ --double ] arg     double variable assignment
->  -v [ --vector ] arg     vector variable assignment
->  -i [ --int ] arg        int variable assignment
->  -m [ --merge ] arg      additional input file to merge into analysis 
->                          parameters before variable assignments
->  --libs arg              Additional libraries with analysis modules to load
->  -f [ --input-file ] arg Specifies input file.
+    user@localhost:~$ analyze --help
+    Allowed options:
+      --help                  produce help message
+      -x [ --skiplatex ]      skip execution of pdflatex
+      -w [ --workdir ] arg    execution directory
+      -c [ --savecfg ] arg    save final configuration (including command line 
+                              overrides) to this file
+      -b [ --bool ] arg       boolean variable assignment
+      -l [ --selection ] arg  selection variable assignment
+      -s [ --string ] arg     string variable assignment
+      -p [ --path ] arg       path variable assignment
+      -d [ --double ] arg     double variable assignment
+      -v [ --vector ] arg     vector variable assignment
+      -i [ --int ] arg        int variable assignment
+      -m [ --merge ] arg      additional input file to merge into analysis 
+                              parameters before variable assignments
+      --libs arg              Additional libraries with analysis modules to load
+      -f [ --input-file ] arg Specifies input file.
 
 Especially useful for scripted usage are the options to modify parameters. If the parameters from the example above were saved to a file "airfoil.ist", the analysis for a different angle of attack, of lets say 5deg, would be executed by:
 
->$ analyze --double geometry/alpha:5 airfoil.ist 
+    $ analyze --double geometry/alpha:5 airfoil.ist 
 
 After the analysis finishes, the latex compiler is automatically run and the PDF is created.
