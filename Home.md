@@ -11,7 +11,8 @@ Contents
 * [[InsightCAD]]
 * [[Executing an Analysis]]
 * [[Enhancing OpenFOAM with InsightCAE]]
-### Developing with InsightCAE
+### Developing InsightCAE
+* [[Adding Features to InsightCAD]]
 * [[Adding OpenFOAM Tools]]
 * [[Adding Case Elements, Handling Parameter Sets in InsightCAE]]
 * [[Creating an Analysis Module in C++, Handling Result Sets in InsightCAE]]
