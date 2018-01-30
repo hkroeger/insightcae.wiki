@@ -6,7 +6,7 @@ In this first example, the usage of the InsightCAE Case Builder is demonstrated.
 
 In this example, a simple external aerodynamics problem is solved: the result will be the drag forces on some object exposed to a wind speed. The object could be a vehicle or a building or something else. It is not so important for this demonstration. We have chosen the object below (downloaded from here: [https://www.thingiverse.com/thing:575245](https://www.thingiverse.com/thing:575245)). The object needs to be a triangulated mesh (STL). This format can exported from almost every CAD software. It was loaded into ParaView to determine its bounding box:
 
-![ParaView geometry bounding box info](/home/hk354/Projekte/insight-doc/elephant_bb_info.png)|![Elephant Geometry Bounding Box](/home/hk354/Projekte/insight-doc/elephant_bb.png)
+![ParaView geometry bounding box info](elephant_bb_info.png)|![Elephant Geometry Bounding Box](elephant_bb.png)
 :--:|:--:
 
 The bounding box is shown on the "Information" tab for the geometry dataset (left image above).
@@ -28,7 +28,7 @@ The domain setup shall be as in the image shown below: The object remains at its
    
  From the domain size, the location of p0 can be computed: p0=(-36 -22.95 0.285)
 
-![CFD Domain created with InsightCAE Case Builder](/home/hk354/Projekte/insight-doc/elephant_domain.png) 
+![CFD Domain created with InsightCAE Case Builder](elephant_domain.png) 
 
 The OpenFOAM work starts by creating a directory for the case and load the OpenFOAM environment by sourcing the appropriate bashrc file (this may be wrapped by some alias):
 
@@ -132,6 +132,6 @@ To visualize the flow field, start ParaView by
 	
 Paraview offers several possibilities for visualization. A common way is to look at streamlines and the pressure field. For the current case, it looks like this:
 	
-![ParaView scene streamlines and pressure distribution](/home/hk354/Projekte/insight-doc/elephant_paraview.png) 
+![ParaView scene streamlines and pressure distribution](elephant_paraview.png) 
 
 Note that the mesh misses some of the features of the initial geometry. This is because of the limited mesh resolution (only refinement up to level 4 was allowed). With a finer mesh, more details will be resolved.
