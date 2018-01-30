@@ -1,7 +1,8 @@
 Getting Started
 ---------------
 
-###Creating an OpenFOAM Simulation from Scratch
+### Creating an OpenFOAM Simulation from Scratch
+
 In this first example, the usage of the InsightCAE Case Builder is demonstrated. This tool is intended to quickly create an OpenFOAM case with all its configuration files from scratch. Internally, InsightCAE manages CFD solver features in so-called case elements which can be combined into a case setup. These case elements are bound the certain features but are not tied to configuration files. For example, the MRF zone case element represents a rotating frame of reference and it writes configuration entries into different files, depending on the OpenFOAM version chosen.
 
 In this example, a simple external aerodynamics problem is solved: the result will be the drag forces on some object exposed to a wind speed. The object could be a vehicle or a building or something else. It is not so important for this demonstration. We have chosen the object below (downloaded from here: [https://www.thingiverse.com/thing:575245](https://www.thingiverse.com/thing:575245)). The object needs to be a triangulated mesh (STL). This format can exported from almost every CAD software. It was loaded into ParaView to determine its bounding box:
@@ -78,16 +79,16 @@ The next step is to edit all required parameters. The following values should be
 	
 * snappyHexMeshDict:
 	* PiM: add one entry (PiM stands for "Point in Mesh")
-		* [0]: "-5 0 1"
+		* \[0\]: "-5 0 1"
 	* features: add one entry
-		* [0]: select type "Geometry"
+		* \[0\]: select type "Geometry"
 			* fileName: Elephant_with_Howdah.stl (use "..." button to open file selection dialog)
 			* name: elephant
 			* maxLevel: 4
 
 * forces:
 	* patches:
-		* [0]: "elephant.*" (enter the quotes as well! They indicate a regular expression)
+		* \[0\]: "elephant.*" (enter the quotes as well! They indicate a regular expression)
 	* rhoInf: 1.2
 	
 The configuration should be saved by clicking on the button "Save config...", because it is needed again later on. The resulting output file is in XML format and can be edited using every text editor. Make sure, the desired OpenFOAM version is selected in the combo box "OF-Version" (it should have been detected from the environment variables), then click on "Create..." to create the OpenFOAM dictionaries.
@@ -112,7 +113,7 @@ Change to the tab "Boundary Conditions" and click on the button "Parse boundary 
 The following parameters need to be set:
 
 * inlet:
-	* velocity/fielddata/values/[0]:
+	* velocity/fielddata/values/\[0\]:
 		* value: "-10 0 0"  ( a velocity of 10m/s in negative x-direction)
 
 * sides:
