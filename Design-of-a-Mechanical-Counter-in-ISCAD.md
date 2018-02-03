@@ -88,3 +88,5 @@ Additionally, two datums are also defined for later use in the top assembly:
  The final part looks like this:
  
  ![InsightCAE ISCAD Counter Trigger Gear](iscad_counter_trigger_gear.png)
+
+Will be continued soon...
