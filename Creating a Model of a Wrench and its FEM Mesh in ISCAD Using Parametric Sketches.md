@@ -61,6 +61,7 @@ The last step is to do the meshing. After the geometry creation statements, an o
 	
 The above procedure calls gmsh to create a mesh file "wrench.med" from the geometry feature "wrench". The mesh size is between 3mm and 0.5mm. When the keyword "linear" appears after the size specification, only linear elements are created. If it it omitted, quadratic elements are used. After that, groups of vertices, edges, faces and/or volumes can be specified for later use in the FEM model.
 Here, we create a face group from all faces of "wrench" which coincide geometrically with any of the faces of "jaw_tool". These will contain the faces which are potentially in contact with the screw head and may be used in the FEM model for contact conditions or for load application. The group is named "scr" in the resulting MED file.
+Optionally, a "@" sign followed by a mesh size may be inserted after the group definition. This sets the mesh size on all vertices of the entity to the specified size.
 Additionally, we need to create a volume group containing all volumes of the model. This determines which part of the model volume is meshed at all.
 
 Once the "@post" section is completed as above, the meshing will be executed on the next model rebuild, if the "Skip Postproc Actions" checkbox is unchecked. Note that it is checked by default. It is also possible to execute iscad in batch mode from the command line ("iscad -b <scriptname>"). Then no GUI will be started, but all statements in the "@post" section are executed.
