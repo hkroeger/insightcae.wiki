@@ -1,4 +1,4 @@
-The goal of this example is the assembly shown below: a two digit mechnical counter, ready to be 3D-printed.
+The goal of this example is the assembly shown below: a two digit mechanical counter, ready to be 3D-printed.
 
 ![InsightCAE ISCAD Counter exploded](iscad_counter_exploded.png) 
 
@@ -17,15 +17,15 @@ The first entries are the definitions of some parameters that are need later in 
 If an assignment is made with "?=" instead of "=", its RHS value can be overriden by some other script which loads the current script through the "loadmodel" command (This will be used later in this example).
 
 	modul ?= 1; 	# gear module
-	t ?= 3; 		# gear thickness
-	dw ?= 2;		# shaft hole diameter
+	t ?= 3; 	# gear thickness
+	dw ?= 2;	# shaft hole diameter
 	tovl ?= 1.5;	# depth of the recess
 
 A geometry feature is created next. There are several commands available for geometry creation, A list is available by typing Ctrl+F (or by selecting Model > Insert feature... in the menu).
 
 ![InsightCAE ISCAD Insert Feature Dialog](iscad_counter_featuredlg.png)
 
-We create a "SpurGear" feature, named "sg1", with a module according to the previously set parameter "model", a fixed number of 20 teeth and the thickness t. Afterwards, the angle of a single tooth is computed and stored in the variable "sg_ang" for later use:
+We create a "SpurGear" feature, named "sg1", with a module according to the previously set parameter "modul", a fixed number of 20 teeth and the thickness t. Afterwards, the angle of a single tooth is computed and stored in the variable "sg_ang" for later use:
 
 	sg1 = SpurGear(modul, 20, t);
 	sg_ang = 2*M_PI/20;
@@ -88,3 +88,5 @@ Additionally, two datums are also defined for later use in the top assembly:
  The final part looks like this:
  
  ![InsightCAE ISCAD Counter Trigger Gear](iscad_counter_trigger_gear.png)
+
+Will be continued soon...
