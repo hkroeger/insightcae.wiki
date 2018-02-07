@@ -43,6 +43,8 @@ Finally, the outer edges of the valve plate are extracted for later specificatio
 	 0.5*D-gap
 	);
 	
+## Meshing using snappyHexMesh
+
 The last step is to do the meshing. After the geometry creation statements, an optional post processing section can appear in ISCAD scripts. It is started by "@post". In this section, different evaluation procedures may be defined. Here we use a single "snappyHexMesh" procedure:
 
 	@post
@@ -80,6 +82,6 @@ The resulting mesh looks like this:
 
 ![InsightCAE ISCAD butterfly valve snappyHexMesh mesh](iscad_butterfly_mesh.png)
 
-Once the mesh is ready, the remaining OpenFOAM case setup can be completed using the OpenFOAM Case Builder (execute "isofCaseBuilder"). See the other tutorial [[Creating an OpenFOAM Simulation from Scratch]] for example.
+Once the mesh is ready, the remaining OpenFOAM case setup can be completed using the OpenFOAM Case Builder (execute "isofCaseBuilder"). See the tutorial [[Creating an OpenFOAM Simulation from Scratch]] for an example of the Case Builder usage (the blockMeshDict_Box and snappyHexMeshDict in the example should be skipped, because we just created the mesh).
 
 ![InsightCAE ISCAD butterfly valve simpleFoam pressure velocity](iscad_butterfly_simpleFoam.png)
