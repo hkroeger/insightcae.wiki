@@ -32,6 +32,25 @@ Thus InsightCAE is also a container for add-ons to other programs.
 - Pre- & Postprocessing tool (OpenFOAM Case Builder)
 - analysis workflow automation tools (GUI)
 
+### Terms and Defintions
+
+InsightCAE bundles tools to create automated simulation procedures. These procedures can be written in Python or C++. The term *__analysis module__* is used for such a procedure.
+
+These modules need input data, i.e. parameters. All parameters for a module are grouped together in a *__parameter set__*. Parameter sets are stored in XML files in human readable format (extension *\*.ist*). They can also be edited in a GUI editor (application *workbench*)
+
+### Recommendations for Working with Shell-based Tools in Linux
+
+Sometimes it is necessary to execute tools in a bash shell, e.g. because no GUI for it is available. And often it is easier to keep an overview in graphical file manager.
+Having a console window open together with a file manager window at the same time is an obvious solution but to do so for many cases at a time may easily confuse the desktop. 
+
+Here are two useful hints to solve this issue:
+ 
+ 1. The KDE file manager *dolphin* offers the possibility to display a console in the lower half of the window. The working directory is synchronized with the directory shown in the graphical window by injection of *cd* commands. Vice versa, when the working directory is changed in the shell, the graphical display is updated as well.
+ ![dolphin file manager with terminal](dolphin_with_terminal.png) 
+
+ 2. There is a Norton-Commander-like file manager named *krusader*. It offers the same functionality regarding the embedded terminal but a more flexible way of displaying multiple folders. In addition to the two list view on the left and right, multiple tabs for folders can be added in each list view. And there is also a rich interface to define custom commands and file associations.
+ ![krusader file manager with terminal](krusader_with_terminal.png)
+ 
 ### Web Resources
 
 - [Source Code Repository](https://github.com/hkroeger/insightcae)
