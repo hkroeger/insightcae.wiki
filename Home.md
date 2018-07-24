@@ -4,7 +4,7 @@ Welcome to InsightCAE!
 Contents
 --------
 ### General
-* [[Introduction]]
+* [Introduction](Introduction)
 * [[Installation]]
 ### Using InsightCAE
 * [[Getting Started, Tutorials]]
