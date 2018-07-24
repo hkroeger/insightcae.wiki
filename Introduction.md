@@ -46,7 +46,7 @@ Having a console window open together with a file manager window at the same tim
 Here are two useful hints to solve this issue:
  
  1. The KDE file manager *dolphin* offers the possibility to display a console in the lower half of the window. The working directory is synchronized with the directory shown in the graphical window by injection of *cd* commands. Vice versa, when the working directory is changed in the shell, the graphical display is updated as well.
- ![dolphin file manager with terminal](/dolphin_with_terminal.png) 
+ ![dolphin file manager with terminal](dolphin_with_terminal.png) 
 
  2. There is a Norton-Commander-like file manager named *krusader*. It offers the same functionality regarding the embedded terminal but a more flexible way of displaying multiple folders. In addition to the two list view on the left and right, multiple tabs for folders can be added in each list view. And there is also a rich interface to define custom commands and file associations.
  ![krusader file manager with terminal](krusader_with_terminal.png)
