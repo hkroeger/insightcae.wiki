@@ -5,9 +5,9 @@ Contents
 --------
 ### General
 * [Introduction](Introduction)
-* [[Installation]]
+* [Installation](Installation)
 ### Using InsightCAE
-* [[Getting Started, Tutorials]]
+* [Getting Started, Tutorials](Getting-Started,-Tutorials)
 * [[InsightCAD]]
 * [[Executing an Analysis]]
 * [[Enhancing OpenFOAM with InsightCAE]]
