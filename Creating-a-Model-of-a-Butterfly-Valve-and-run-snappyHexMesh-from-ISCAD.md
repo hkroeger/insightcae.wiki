@@ -82,6 +82,6 @@ The resulting mesh looks like this:
 
 ![InsightCAE ISCAD butterfly valve snappyHexMesh mesh](iscad_butterfly_mesh.png)
 
-Once the mesh is ready, the remaining OpenFOAM case setup can be completed using the OpenFOAM Case Builder (execute "isofCaseBuilder"). See the tutorial [[Creating an OpenFOAM Simulation from Scratch]] for an example of the Case Builder usage (the blockMeshDict_Box and snappyHexMeshDict in the example should be skipped, because we just created the mesh).
+Once the mesh is ready, the remaining OpenFOAM case setup can be completed using the OpenFOAM Case Builder (execute "isofCaseBuilder"). See the tutorial [Creating an OpenFOAM Simulation from Scratch](Creating-an-OpenFOAM-Simulation-from-Scratch) for an example of the Case Builder usage (the blockMeshDict_Box and snappyHexMeshDict in the example should be skipped, because we just created the mesh).
 
 ![InsightCAE ISCAD butterfly valve simpleFoam pressure velocity](iscad_butterfly_simpleFoam.png)
