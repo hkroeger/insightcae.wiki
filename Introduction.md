@@ -32,11 +32,7 @@ Thus InsightCAE is also a container for add-ons to other programs.
 - Pre- & Postprocessing tool (OpenFOAM Case Builder)
 - analysis workflow automation tools (GUI)
 
-### Terms and Defintions
 
-InsightCAE bundles tools to create automated simulation procedures. These procedures can be written in Python or C++. The term *__analysis module__* is used for such a procedure.
-
-These modules need input data, i.e. parameters. All parameters for a module are grouped together in a *__parameter set__*. Parameter sets are stored in XML files in human readable format (extension *\*.ist*). They can also be edited in a GUI editor (application *workbench*)
 
 ### Recommendations for Working with Shell-based Tools in Linux
 

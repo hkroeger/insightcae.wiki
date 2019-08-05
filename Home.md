@@ -3,14 +3,20 @@ Welcome to InsightCAE!
 
 Contents
 --------
+
 ### General
 * [Introduction](Introduction)
 * [Installation](Installation)
+
+
 ### Using InsightCAE
-* [Getting Started, Tutorials](Getting-Started,-Tutorials)
+* [Terms and Concepts](insightcae-concepts)
 * [InsightCAD](InsightCAD)
 * [Executing an Analysis](Executing-an-Analysis)
 * [Enhancing OpenFOAM with InsightCAE](Enhancing-OpenFOAM-with-InsightCAE)
+* [Getting Started, Tutorials](Getting-Started,-Tutorials)
+
+
 ### Developing InsightCAE
 * [[Adding Features to InsightCAD]]
 * [[Adding OpenFOAM Tools]]
