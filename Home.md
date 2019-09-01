@@ -11,9 +11,9 @@ Contents
 
 ### Using InsightCAE
 * [Terms and Concepts](insightcae-concepts)
-* [InsightCAD](InsightCAD)
 * [Executing an Analysis](Executing-an-Analysis)
 * [Enhancing OpenFOAM with InsightCAE](Enhancing-OpenFOAM-with-InsightCAE)
+* [InsightCAD](InsightCAD)
 * [Getting Started, Tutorials](Getting-Started,-Tutorials)
 
 

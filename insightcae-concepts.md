@@ -16,8 +16,21 @@ The InsightCAE base distribution contains a number of generic analysis modules a
 
 #### Analysis Module
 
-InsightCAE bundles tools to create automated simulation procedures. These procedures can be written in Python or C++. The term *__analysis module__* is used for such a procedure.
+InsightCAE bundles tools to create automated simulation procedures. These procedures can be written in Python or C++. The term *__analysis module__* or *__workflow module__* is used for such a procedure.
+
+Actually, an analysis module is like a function in programming: it gets input parameters, executed some actions and returns a results data structure.
 
 #### Parameter Set
 
-These modules need input data, i.e. parameters. All parameters for a module are grouped together in a *__parameter set__*. Parameter sets are stored in XML files in human readable format (extension *\*.ist*). They can also be edited in a GUI editor (application *workbench*)
+The analysis modules need input data, i.e. parameters. All parameters for a module are grouped together in a *__parameter set__*. Parameter sets are stored in XML files in human readable format (extension *\*.ist*). They can also be edited in a GUI editor (application *workbench*). 
+Many analysis modules need external files (like CAD data in STL or any other format). These files can simply be referred in a parameter set by their relative path (relative to the ist-file containing the reference) or absolute path. It is also possible to embed the external files into the XML file in an ASCII-encoded form. This simplifies transfer of analysis setup from one computer to another, e.g. for remote execution.
+
+#### Result Set
+
+The result of an analysis is returned in a *__result set__*. This is a hierarchical data structure which contains nodes like scalar values, charts, contour plots, images, tables or similar entities.
+It can be stored on disk in XML format.
+There is also a renderer which converts a result set into a PDF report.
+
+#### Case Element
+
+The setup of CFD-runs is put together from a number of so-called Case Elements. Each Case Element represents some functional feature. It might be a boundary condition or a turbulence model or something similar.
