@@ -14,11 +14,11 @@ The InsightCAE base distribution contains a number of generic analysis modules a
 
 ### Terms and Defintions
 
-#### Analysis Module
+#### Analysis
 
-InsightCAE bundles tools to create automated simulation procedures. These procedures can be written in Python or C++. The term *__analysis module__* or *__workflow module__* is used for such a procedure.
+InsightCAE bundles tools to create automated simulation procedures. These procedures can be written in Python or C++. The term *__analysis__* or *__workflow module__* is used for such a procedure.
 
-Actually, an analysis module is like a function in programming: it gets input parameters, executed some actions and returns a results data structure.
+Actually, an analysis is like a function in programming: it gets input parameters, executed some actions and returns a results data structure.
 
 #### Parameter Set
 

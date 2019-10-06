@@ -11,8 +11,12 @@ Contents
 
 ### Using InsightCAE
 * [Terms and Concepts](insightcae-concepts)
-* [Executing an Analysis](Executing-an-Analysis)
+* [Example:Executing an Analysis](Executing-an-Analysis)
+* [Working with Analyses](Working-with-Analyses)
 * [Enhancing OpenFOAM with InsightCAE](Enhancing-OpenFOAM-with-InsightCAE)
+* Useful analyses which are readily included in InsightCAE
+	* [Numerical Wind Tunnel](Numerical-Wind-Tunnel)
+	* [Internal Pressure Loss](Internal-Pressure-Loss)
 * [InsightCAD](InsightCAD)
 * [Getting Started, Tutorials](Getting-Started,-Tutorials)
 
