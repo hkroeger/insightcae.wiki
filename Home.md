@@ -17,6 +17,7 @@ Contents
 * Useful analyses which are readily included in InsightCAE
 	* [Numerical Wind Tunnel](Numerical-Wind-Tunnel)
 	* [Internal Pressure Loss](Internal-Pressure-Loss)
+* [Example: Addon Flooding](Flooding_module)
 * [InsightCAD](InsightCAD)
 * [Getting Started, Tutorials](Getting-Started,-Tutorials)
 
