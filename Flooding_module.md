@@ -143,4 +143,4 @@ The displayed so-called result elements, can be compiled into a PDF-Report by se
 
 ![Flooding GeometryI](flooding_patches_3.png)
 
-[Video: Flooding of ship compartmente](https://silentdynamics.de/wp-content/uploads/2019/11/video_flooding_module.mpg "Flooding of compartment")
+[Video: Flooding of ship compartment](https://silentdynamics.de/wp-content/uploads/2019/11/video_flooding_module.mpg "Flooding of compartment")
